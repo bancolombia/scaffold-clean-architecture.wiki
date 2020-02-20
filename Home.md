@@ -6,3 +6,11 @@
 |---|---|---|---|
 |Feb 2020 |Complete |1.5.x |Gradle plugin to create a java application based on Clean Architecture|
 |TBD |Not Started  |1.6 |Generate generics details|
+
+## More 
+
+* [Release Notes](https://github.com/bancolombia/scaffold-clean-architecture/releases)
+* If you have questions, please read our [[FAQ]]
+* Want to contribute, read [this](https://github.com/bancolombia/scaffold-clean-architecture/wiki/Contributing)
+* [License](https://github.com/bancolombia/scaffold-clean-architecture/blob/master/LICENSE)
+
