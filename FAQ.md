@@ -1,6 +1,7 @@
 # FAQ
 
 #### What is Scaffold Clean Architecture
+Scaffold Clean Architecture is a gradle plugin to create a clean application in Java that already works, It follows our best practices!
 
 
 #### What are the limitations of Scaffold Clean Architecture
