@@ -4,6 +4,8 @@
 
 
 #### What are the limitations of Scaffold Clean Architecture
+* Java 8 or greater
+* Gradle 5 or greater
 
 #### Can I have xxxx feature?
 
