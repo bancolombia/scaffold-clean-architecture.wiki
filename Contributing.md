@@ -24,11 +24,11 @@ Things we pay attention in a PR :
 * On pull requests, please document the change, what it brings, what is the benefit.
 * Clean commit history in the topic branch in your fork of the repository, even during review. That means that commits are rebased and squashed if necessary, so that each commit clearly changes one things and there are no extraneous fix-ups.
   
-_Exemple_:
+_Example_:
 
   ```
-  Fixes #73 : The new feature
-  Fixes #73 : Refactors this part of Mockito to make feature possible
+  Feature #73 : The new feature
+  Fixes #74 : Refactor unit tests
   ```
 * In the code, always test your feature / change, in unit tests.
 
