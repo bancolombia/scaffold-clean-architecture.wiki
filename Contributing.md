@@ -5,7 +5,7 @@ Which branch:
 
 ## Pull request criteria
 
-* At least one commit message in the PR starts with Fixes #id : where id is an issue tracker id. This allows automated release notes generation. Also GitHub will track the issue and close it when the PR is merged.
+* if you are attending an issue, add this id in your pull request.
 * Include tests
 * For new features consider adding new documentation item in Readme file
 * Also, look at the GitHub's Pull Request guide
