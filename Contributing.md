@@ -5,7 +5,7 @@ Which branch:
 
 ## Pull request criteria
 
-* if you are attending an issue, add this id in your pull request.
+* If you are attending an issue, add this id in your pull request.
 * Include tests
 * For new features consider adding new documentation item in Readme file
 * Also, look at the GitHub's Pull Request guide
