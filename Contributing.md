@@ -23,14 +23,35 @@ Things we pay attention in a PR :
 
 * On pull requests, please document the change, what it brings, what is the benefit.
 * Clean commit history in the topic branch in your fork of the repository, even during review. That means that commits are rebased and squashed if necessary, so that each commit clearly changes one things and there are no extraneous fix-ups.
-  
-_Example_:
-
-  ```
-  Feature #73 : The new feature
-  Fixes #74 : Refactor unit tests
-  ```
 * In the code, always test your feature / change, in unit tests.
+
+
+### Commits
+
+Good commit messages serve at least three important purposes:
+
+- To speed up the reviewing process
+- To help us write a good release note
+  To help the future maintainers (it could be you!), say five years into the future, to find out why a particular change was made to the code or why a specific feature was added.
+
+Rules:
+
+1. Write the summary line and description of what you have done in the imperative mood, that is as if you were commanding someone. Start the line with "Fix", "Add", "Change" instead of "Fixed", "Added", "Changed"
+2. Contain a short description of the change (preferably 50 characters or less, and no more than 72 characters)
+3. be entirely in lowercase with the exception of proper nouns, acronyms, and the words that refer to code, like function/variable names
+4. Keep the second line blank.
+5. If your commit introduces a breaking change (semver-major), it should contain an explanation about the reason of the breaking change, which situation would trigger the breaking change and what is the exact change.
+6. Use the body to explain what and why vs. how
+
+For example:
+
+```
+test: add functional test for non-standard base libraries
+ci: support for Ubuntu 18 & CentOS 7
+deps: upgrade express to 4.17.1
+deps: standardjs as style guide, linter, and formatter
+```
+
 
 
 
