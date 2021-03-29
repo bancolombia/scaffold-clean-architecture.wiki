@@ -28,7 +28,18 @@ and award you the `Contributor` label after the changes have been merged,
 make sure this local email is also added to your
 [GitHub email list](https://github.com/settings/emails).
 
-### Step 2: Branch
+### Step 2: Hook
+ We have a pre-commit hook to format the code and warrant the unit test pass, you only need to install this with the following command.
+
+```text
+$ ./gradlew installGitHooks
+```
+if you will be interest to format the code in any time , execute this command
+
+```text
+$ ./gradlew goJF
+```
+### Step 3: Branch
 
 As a best practice to keep your development environment as organized as
 possible, create local branches to work within. These should also be created
