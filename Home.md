@@ -6,6 +6,7 @@
 |---|---|---|---|
 |Feb 2020 |Complete |1.5.x |Gradle plugin to create a java application based on Clean Architecture|
 |Jun 2020 |Complete  |1.6.x |Generate generics details|
+|Octubre 2021 |Do It  |2.x |Update project|
 
 ## More 
 
