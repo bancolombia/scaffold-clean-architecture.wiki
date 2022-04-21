@@ -6,7 +6,8 @@
 |---|---|---|---|
 |Feb 2020 |Complete |1.5.x |Gradle plugin to create a java application based on Clean Architecture|
 |Jun 2020 |Complete  |1.6.x |Generate generics details|
-|Octubre 2021 |Complete  |2.x |Update project|
+|Oct 2021 |Complete  |2.x |Update project|
+|Dec 2021 |Complete  |2.x |[UI from intellij IDE](https://github.com/bancolombia/scaffold-ca-intellij-plugin)|
 
 ## More 
 
