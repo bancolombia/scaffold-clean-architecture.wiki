@@ -8,6 +8,9 @@
 |Jun 2020 |Complete  |1.6.x |Generate generics details|
 |Oct 2021 |Complete  |2.x |Update project|
 |Dec 2021 |Complete  |2.x |[UI from intellij IDE](https://github.com/bancolombia/scaffold-ca-intellij-plugin)|
+|Jun 2022 |To Do  |2.x |Jenkins Pipeline|
+|Jul 2022 |To Do  |2.x |Performance Tests|
+
 
 ## More 
 
