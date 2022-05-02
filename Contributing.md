@@ -77,7 +77,7 @@ Things we pay attention in a PR :
 * In the code, always test your feature / change, in unit tests.
 
 ### UpgradeAction
-From version 2.2.6 you should implement an UpgradeAction, this implementation will be required if you had changed any structural file like:
+From version 2.3.0 you should implement an UpgradeAction, this implementation will be required if you had changed any structural file like:
 - main.gradle
 - build.gradle
 - applications/app-service/build.gradle
