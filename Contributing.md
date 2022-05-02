@@ -76,6 +76,21 @@ Things we pay attention in a PR :
 * Clean commit history in the topic branch in your fork of the repository, even during review. That means that commits are rebased and squashed if necessary, so that each commit clearly changes one things and there are no extraneous fix-ups.
 * In the code, always test your feature / change, in unit tests.
 
+### UpgradeAction
+From version 2.2.6 you should implement an UpgradeAction, this implementation will be required if you had changed any structural file like:
+- main.gradle
+- build.gradle
+- applications/app-service/build.gradle
+- gradle.properties
+- other similar
+
+This upgrade action is intended to keep upgraded the projects that have been created with a previous plugin version, allowing it to be able to have the new features by simple running the `gradle updateCleanArchitecture` task.
+
+The UpgradeAction should be implemented in the package `co.com.bancolombia.factory.upgrades.actions` and should have an specific date based name, which allows that the update occurs in the order which it is created.
+
+The standard is UpgradeY(year)M(month)D(day of month)
+
+If your pull request have structural changes and it does not comes with an UpgradeAction, it will be rejected.
 
 ### Commits
 
