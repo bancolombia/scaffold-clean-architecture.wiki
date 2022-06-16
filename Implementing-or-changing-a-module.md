@@ -23,7 +23,23 @@ Actually this templates should consider some variables that will impact the temp
 - reactive: Boolean variable disabled by default, this variable should be used to determine the resources directory of the templates by following the standard \<module-name> for non reactive and \<module-name>-reactive for reactive modules.
 
 ## Predefined variables
-Comming soon...
+- **projectName**: the project name assigned by the user when running the `cleanArchitecture` task.
+- **projectNameLower**: the same value of projectName but in lower case.
+- **package**: package defined by the user when the project was created, for example**: `co.com.bancolombia.sample`
+- **packagePath**: package path of the package defined, for example: `co/com/bancolombia/sample`
+- **language**: language of the project, could be `java` or `kotlin`
+- versions defined in `Constants`
+    - **pluginVersion**: `Constants.PLUGIN_VERSION`
+    - **springBootVersion**: `Constants.SPRING_BOOT_VERSION`
+    - **kotlinVersion**: `Constants.KOTLIN_VERSION`
+    - **sonarVersion**: `Constants.SONAR_VERSION`
+    - **jacocoVersion**: `Constants.JACOCO_VERSION`
+    - **gradleVersion**: `Constants.GRADLE_WRAPPER_VERSION`
+    - **asyncCommonsStarterVersion**: `Constants.RCOMMONS_ASYNC_COMMONS_STARTER_VERSION`
+    - **objectMapperVersion**: `Constants.RCOMMONS_OBJECT_MAPPER_VERSION`
+    - **coberturaVersion**: `Constants.COBERTURA_VERSION`
+    - **lombokVersion**: `Constants.LOMBOK_VERSION`
+    - **commonsJmsVersion**: `Constants.COMMONS_JMS_VERSION`
 
 # Implementing a new module
 
