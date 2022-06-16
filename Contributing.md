@@ -54,6 +54,10 @@ We suggest that the name of the branch be separated with hyphens and be concise 
 Which branch:
 * Make your pull request target master.
 
+### Step 4: Make the changes
+
+You could follow this [guide](https://github.com/bancolombia/scaffold-clean-architecture/wiki/Implementing-or-changing-a-module)
+
 ## Pull request criteria
 
 * If you are attending an issue, add this id in your pull request.
