@@ -96,6 +96,19 @@ The standard is UpgradeY(year)M(month)D(day of month)
 
 If your pull request have structural changes and it does not comes with an UpgradeAction, it will be rejected.
 
+### Analytics
+If your pull request contains a new Gradle Task, this should add the analytics usage, for example.
+```java
+  @TaskAction
+  public void deleteModule() throws IOException {
+    long start = System.currentTimeMillis(); // this one
+    // Your task code
+    sendAnalytics(type, System.currentTimeMillis() - start); // and this one
+   // Where type is related to the kind of module that you are generating or affecting, for example in the gda task is the adapter type.
+  }
+
+```
+
 ### Commits
 
 Good commit messages serve at least three important purposes:
