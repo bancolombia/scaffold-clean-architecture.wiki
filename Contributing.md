@@ -96,18 +96,26 @@ The standard is UpgradeY(year)M(month)D(day of month)
 
 If your pull request have structural changes and it does not comes with an UpgradeAction, it will be rejected.
 
-### Analytics
-If your pull request contains a new Gradle Task, this should add the analytics usage, for example.
-```java
-  @TaskAction
-  public void deleteModule() throws IOException {
-    long start = System.currentTimeMillis(); // this one
-    // Your task code
-    sendAnalytics(type, System.currentTimeMillis() - start); // and this one
-   // Where type is related to the kind of module that you are generating or affecting, for example in the gda task is the adapter type.
-  }
+### New Tasks
+If your contribution will have new tasks, you can use one of the existing abstractions, and you should use the annotation @CATask providing a name, description and a shortcut
+- [AbstractCleanArchitectureDefaultTask](https://github.com/bancolombia/scaffold-clean-architecture/blob/master/src/main/java/co/com/bancolombia/task/AbstractCleanArchitectureDefaultTask.java)
+- [AbstractResolvableTypeTask](https://github.com/bancolombia/scaffold-clean-architecture/blob/master/src/main/java/co/com/bancolombia/task/AbstractCleanArchitectureDefaultTask.java)
 
-```
+### New Module Factories
+
+If your contribution has a new item of type DrivenAdapter, EntryPoint, PerformaceTest, AcceptanceTest, Helper or Pipeline these modules factories should be named and located following the next rule.
+
+Name: Should contain the prefix of his type, for example DrivenAdapter -> DrivenAdapterR2DBC, project will infer the driven adapter type as `R2DBC`
+Package Location: Should be located in the corresponding package as you can see in the next table:
+
+| Type           | Package                                      |
+|----------------|----------------------------------------------|
+| DrivenAdapter  | co.com.bancolombia.factory.adapters          |
+| EntryPoint     | co.com.bancolombia.factory.entrypoints       |
+| AcceptanceTest | co.com.bancolombia.factory.tests.acceptance  |
+| PerformaceTest | co.com.bancolombia.factory.tests.performance |
+| Helper         | co.com.bancolombia.factory.helpers           |
+| Pipeline       | co.com.bancolombia.factory.pipelines         |
 
 ### Commits
 
