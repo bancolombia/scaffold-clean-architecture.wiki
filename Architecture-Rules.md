@@ -1,0 +1,1 @@
+Predefined Architecture Rules
