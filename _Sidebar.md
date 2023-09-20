@@ -1,11 +1,10 @@
-*  [[Pressets]]
+* [[Home]]
 
+  *  [[FAQ]]
+  *  [[Contributing]]
+     *  [[Implementing-or-changing-a-module]]
+  * [[Architecture-Rules]]
 ***
-* [Getting Started](https://github.com/bancolombia/dart-code-linter/blob/trunk/GETTINGSTARTED.md)
-* [Changelog](https://github.com/bancolombia/dart-code-linter/blob/trunk/CHANGELOG.md)
-* [Troubleshooting](https://github.com/bancolombia/dart-code-linter/blob/trunk/TROUBLESHOOTING.md)
-***
-* [Code of Conduct](https://github.com/bancolombia/dart-code-linter/blob/trunk/CODE-OF-CONDUCT.md)
-* [Contributing](https://github.com/bancolombia/dart-code-linter/blob/trunk/CONTRIBUTING.md)
-* [Governance](https://github.com/bancolombia/dart-code-linter/blob/trunk/GOVERNANCE.md)
-* [License](https://github.com/bancolombia/dart-code-linter/blob/trunk/LICENSE)
+
+* [About Clean Architecture](https://medium.com/bancolombia-tech/clean-architecture-aislando-los-detalles-4f9530f35d7a)
+* [License](https://github.com/bancolombia/scaffold-clean-architecture/blob/master/LICENSE)
