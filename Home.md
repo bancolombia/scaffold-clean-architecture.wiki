@@ -12,8 +12,8 @@
 |May 2022 |Complete  |2.4.X |SQS adapter for java|
 |May 2022 |Complete  |2.4.X |Metrics for java with micrometer|
 |Jun 2022 |To Do  |2.4.X |Metrics for kotlin with micrometer|
-|Jun 2022 |To Do  |2.x |Jenkins Pipeline|
-|Jul 2022 |To Do  |2.x |Performance Tests|
+|Jun 2022 |Completed |2.x |Jenkins Pipeline|
+|Jul 2022 |Completed |2.x |Performance Tests|
 
 
 ## More 
